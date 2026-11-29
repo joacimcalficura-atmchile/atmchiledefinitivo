@@ -52,106 +52,106 @@ const PILLARS: SecurityPillar[] = [
     {
         id: "nch-iso-27001",
         title: "NCh-ISO 27001 · en proceso de certificación",
-        shortDesc: "Sistema de Gestión de Seguridad de la Información. Auditorías continuas y gestión robusta de riesgos bajo norma chilena e internacional.",
+        shortDesc: "Estamos implementando nuestro Sistema de Gestión de Seguridad de la Información, con gestión de riesgos bajo la norma chilena e internacional.",
         icon: <BadgeCheck className="w-5 h-5" />,
-        badge: "SGSI · AUDITORÍA · RIESGOS",
+        badge: "SGSI · RIESGOS · EN PROCESO",
         modal: {
-            tag: "NCh-ISO 27001:2022",
+            tag: "NCh-ISO 27001:2022 · en proceso",
             headline: "Sistema de Gestión de Seguridad de la Información",
-            intro: "La norma NCh-ISO/IEC 27001, adoptada por el Instituto Nacional de Normalización (INN) para Chile, establece los requisitos para implementar, mantener y mejorar continuamente un SGSI alineado con los estándares internacionales más exigentes.",
+            intro: "La norma NCh-ISO/IEC 27001, adoptada en Chile por el Instituto Nacional de Normalización (INN), define cómo implementar, mantener y mejorar un SGSI. En ATM estamos en proceso de certificación y ya trabajamos con sus prácticas.",
             sections: [
                 {
-                    heading: "Alcance y Marco Legal",
-                    body: "Cubrimos todos los activos de información críticos bajo el Decreto Supremo N° 83 y la Política Nacional de Ciberseguridad 2023-2028. El SGSI incluye procedimientos de clasificación de activos, análisis de amenazas y planes de tratamiento de riesgos documentados y revisados por un CISO certificado."
+                    heading: "Alcance",
+                    body: "Identificamos y clasificamos los activos de información con los que trabajamos, analizamos sus amenazas y definimos cómo tratar cada riesgo. Tomamos como referencia la Política Nacional de Ciberseguridad 2023-2028."
                 },
                 {
-                    heading: "Gestión de Riesgos (Cláusula 6.1)",
-                    body: "Evaluación de riesgos mediante metodología ISO/IEC 27005. Criterios de aceptación definidos, registro de riesgos formalizados y revisión semestral. Controles seleccionados del Anexo A con Declaración de Aplicabilidad (SoA) mantenida al día."
+                    heading: "Gestión de Riesgos",
+                    body: "Evaluamos los riesgos con criterios de aceptación definidos y los registramos para hacerles seguimiento. Seleccionamos los controles del Anexo A que aplican a nuestra operación y los revisamos periódicamente."
                 },
                 {
-                    heading: "Auditorías Internas y Revisiones",
-                    body: "Ciclo de auditorías internas trimestrales con registros de no-conformidades y planes de acción correctiva. Revisión gerencial anual con métricas KPI de seguridad (MTTD, MTTR, ratio de incidentes). Preparación completa para auditoría externa de certificación."
+                    heading: "Camino a la Certificación",
+                    body: "Avanzamos en la documentación, los registros y las revisiones internas que exige la norma, como preparación para la auditoría externa de certificación. Te contamos en qué etapa estamos cuando lo necesites."
                 }
             ],
-            cta: "Ver Hoja de Ruta de Certificación"
+            cta: "Consultar estado de la certificación"
         }
     },
     {
         id: "ley-ciberseguridad-chile",
         title: "Ley Marco de Ciberseguridad",
-        shortDesc: "Cumplimiento de la nueva Ley N°21.663 chilena, infraestructura crítica y protección de datos personales (Ley N°19.628 actualizada).",
+        shortDesc: "Prácticas alineadas a la Ley N°21.663 de Ciberseguridad y a la protección de datos personales (Ley N°19.628 y su actualización, Ley N°21.719).",
         icon: <ShieldCheck className="w-5 h-5" />,
         badge: "LEY 21.663 · CSIRT · DATOS",
         modal: {
             tag: "Ley N°21.663 · Chile 2024",
-            headline: "Cumplimiento Ley Marco de Ciberseguridad e Infraestructura Crítica",
-            intro: "La Ley N°21.663 (promulgada en 2024) establece la Agencia Nacional de Ciberseguridad (ANCI) y define obligaciones concretas para operadores de infraestructura crítica de la información. Nuestra plataforma está diseñada para cumplir cada artículo exigible.",
+            headline: "Alineados a la Ley Marco de Ciberseguridad",
+            intro: "La Ley N°21.663 (2024) crea la Agencia Nacional de Ciberseguridad (ANCI) y fija obligaciones para las instituciones que prestan servicios esenciales. Diseñamos nuestras soluciones para ayudarte a cumplir lo que te corresponde.",
             sections: [
                 {
-                    heading: "Notificación Obligatoria de Incidentes (Art. 23)",
-                    body: "Implementamos pipelines de detección y reporte automático al CSIRT Nacional dentro de las 3 horas exigidas por la ley para incidentes críticos. Contamos con runbooks documentados para cada categoría de incidente (confidencialidad, integridad, disponibilidad)."
+                    heading: "Gestión y Reporte de Incidentes",
+                    body: "Mantenemos procedimientos para detectar, registrar y escalar incidentes de seguridad, de modo que tu empresa pueda notificar a tiempo al CSIRT Nacional cuando la ley lo exija."
                 },
                 {
-                    heading: "Protección de Datos Personales — Ley N°19.628",
-                    body: "Base de datos mínima necesaria para el servicio (data minimization). Contratos de mandatarios/procesadores firmados y auditados. Procedimientos de ejercicio de derechos ARCO documentados con time-to-respond < 15 días hábiles. Transferencias internacionales solo a países con nivel de protección adecuado."
+                    heading: "Protección de Datos Personales",
+                    body: "Tratamos solo los datos necesarios para el servicio (minimización), formalizamos los encargos de tratamiento con nuestros proveedores y atendemos las solicitudes de acceso, rectificación, supresión y oposición dentro de los plazos legales."
                 },
                 {
-                    heading: "Coordinación con CSIRT Gov y Sectorial",
-                    body: "Integración técnica con los indicadores de compromiso (IoC) publicados por CSIRT del Gobierno de Chile. Participación en mesas de trabajo sectoriales para el intercambio de inteligencia de amenazas bajo el Protocolo TLP (Traffic Light Protocol)."
+                    heading: "Inteligencia de Amenazas",
+                    body: "Seguimos las alertas e indicadores de compromiso (IoC) que publica el CSIRT de Gobierno de Chile y los consideramos al revisar nuestros controles."
                 }
             ],
-            cta: "Descargar Declaración de Conformidad Legal"
+            cta: "Conversar sobre la Ley 21.663"
         }
     },
     {
         id: "zero-trust-aes256",
         title: "Zero Trust & Encriptación AES-256",
-        shortDesc: "Arquitectura Zero Trust nativa. AES-256 en reposo y TLS 1.3 en tránsito. Control de accesos granular con principio de mínimo privilegio.",
+        shortDesc: "Enfoque Zero Trust, cifrado AES-256 en reposo y TLS en tránsito. Control de accesos con el principio de mínimo privilegio.",
         icon: <Lock className="w-5 h-5" />,
-        badge: "AES-256 · TLS 1.3 · RBAC",
+        badge: "AES-256 · TLS · RBAC",
         modal: {
-            tag: "Zero Trust Architecture",
-            headline: "Encriptación de Nivel Militar y Control de Accesos Granular",
-            intro: "Nuestra arquitectura opera bajo el principio 'Never Trust, Always Verify'. Todo acceso — interno o externo — es auténticado, autorizado y cifrado antes de permitir cualquier operación sobre datos sensibles.",
+            tag: "Enfoque Zero Trust",
+            headline: "Cifrado de Datos y Control de Accesos",
+            intro: "Trabajamos con el principio «nunca confiar, siempre verificar»: cada acceso a datos sensibles se autentica y autoriza, y la información viaja cifrada.",
             sections: [
                 {
-                    heading: "Encriptación de Datos",
-                    body: "AES-256-GCM en reposo para todas las bases de datos y almacenamiento de archivos. TLS 1.3 estricto (sin fallback a 1.2) en todos los canales de transmisión. Gestión de claves mediante KMS dedicado con rotación automática cada 90 días y hardware security modules (HSM) para claves maestras."
+                    heading: "Cifrado de Datos",
+                    body: "Datos cifrados con AES-256 en reposo y con TLS en tránsito. Las claves se gestionan en Google Cloud KMS, con rotación periódica."
                 },
                 {
                     heading: "Autenticación y Autorización",
-                    body: "MFA obligatorio con TOTP (RFC 6238) y soporte de llaves de seguridad FIDO2/WebAuthn. RBAC + ABAC con revisiones de permisos trimestrales automatizadas. Sesiones JWT de vida corta (15 min) con refresh token rotation y detección de uso anómalo mediante ML."
+                    body: "Autenticación multifactor (MFA) para accesos administrativos, permisos por rol (RBAC) según el principio de mínimo privilegio y sesiones con expiración."
                 },
                 {
-                    heading: "Microsegmentación de Red",
-                    body: "Segmentación de la infraestructura en zonas de confianza con políticas iptables y grupos de seguridad de nube. Inspección TLS en gateway con bloqueo automático de tráfico anómalo. VPNs de acceso basadas en identidad con registros de auditoría centralizados (SIEM)."
+                    heading: "Segmentación y Registro",
+                    body: "Separamos los entornos y restringimos el acceso a la infraestructura con reglas de red del proveedor cloud. Los accesos administrativos quedan registrados para su revisión."
                 }
             ],
-            cta: "Solicitar Arquitectura de Referencia"
+            cta: "Conversar sobre tu arquitectura"
         }
     },
     {
         id: "owasp-sanitizacion",
         title: "Sanitización & Validación OWASP",
-        shortDesc: "Prevención estricta de Inyecciones SQL, XSS y mitigación del OWASP Top 10 desde el backend con validación esquemas Zod.",
+        shortDesc: "Prevención de inyecciones SQL y XSS, y mitigación del OWASP Top 10 desde el backend con validación de esquemas Zod.",
         icon: <FileCode2 className="w-5 h-5" />,
         badge: "OWASP · ZOD · PARAMETERIZED",
         modal: {
-            tag: "OWASP Top 10 — 2021/2025",
-            headline: "Sanitización Total y Defensa en Capas contra Vulnerabilidades Web",
-            intro: "Implementamos controles técnicos específicos para cada vulnerabilidad del OWASP Top 10, con validación de entrada en todas las capas (API Gateway, servidor de aplicaciones y base de datos), eliminando vectores de ataque desde el origen.",
+            tag: "OWASP Top 10",
+            headline: "Defensa en Capas contra Vulnerabilidades Web",
+            intro: "Desarrollamos con el OWASP Top 10 como referencia: validamos las entradas y aplicamos controles en el servidor para reducir los vectores de ataque desde el origen.",
             sections: [
                 {
-                    heading: "Validación y Sanitización de Entradas (A03 — Injection)",
-                    body: "100% de endpoints API validados mediante esquemas Zod con modo strict. Consultas parametrizadas obligatorias (sin interpolación de strings en SQL). Salida codificada con encode/escape contextual (HTML, JS, URL, CSS) para prevención XSS. CSP Level 3 con nonces dinámicos en cada respuesta para bloquear scripts no autorizados."
+                    heading: "Validación de Entradas (Inyección y XSS)",
+                    body: "Validamos los datos de entrada con esquemas Zod, usamos consultas parametrizadas (sin concatenar texto en SQL) y escapamos la salida para prevenir XSS."
                 },
                 {
-                    heading: "Gestión de Autenticación y Sesiones (A01, A07)",
-                    body: "Contraseñas hasheadas con Argon2id (configuración: m=65536, t=3, p=4). Tiempo de respuesta de login constante para prevenir enumeración de usuarios. Rate limiting por IP + usuario con exponential backoff. Invalidación de sesión universal (logout de todos los dispositivos) disponible para el usuario."
+                    heading: "Autenticación y Sesiones",
+                    body: "Contraseñas almacenadas con algoritmos de hash modernos, límites de intentos de inicio de sesión y cierre de sesión que invalida el acceso."
                 },
                 {
-                    heading: "Componentes y Configuración Segura (A05, A06)",
-                    body: "Auditoría semanal automatizada de dependencias con `npm audit` y Snyk. Política de dependencias: solo versiones LTS con mantenimiento activo. Headers de seguridad HTTP configurados: HSTS (max-age=31536000), X-Frame-Options: DENY, X-Content-Type-Options: nosniff, Permissions-Policy restrictiva."
+                    heading: "Dependencias y Configuración Segura",
+                    body: "Revisamos las dependencias en busca de vulnerabilidades conocidas y las mantenemos actualizadas. Configuramos cabeceras de seguridad HTTP como HSTS, X-Frame-Options y X-Content-Type-Options."
                 }
             ],
             cta: "Solicitar Detalle de Controles OWASP"
@@ -160,55 +160,55 @@ const PILLARS: SecurityPillar[] = [
     {
         id: "bcp-drp",
         title: "Continuidad de Negocio (BCP/DRP)",
-        shortDesc: "Planes de recuperación ante desastres, redundancia de servidores y arquitecturas resilientes con un SLA de disponibilidad del 99,597 %.",
+        shortDesc: "Respaldos, planes de recuperación ante desastres y arquitecturas resilientes con un SLA de disponibilidad del 99,597 %.",
         icon: <RefreshCw className="w-5 h-5" />,
         badge: "BCP · RTO<4H · RPO<1H",
         modal: {
-            tag: "ISO 22301 · BCP / DRP",
-            headline: "Continuidad Operacional y Recuperación ante Desastres Garantizada",
-            intro: "La continuidad del negocio de cada cliente es no negociable. Nuestra arquitectura cloud-native está diseñada para garantizar una disponibilidad del 99,597 % (SLA) con planes de recuperación probados y documentados según las buenas prácticas de ISO 22301.",
+            tag: "BCP / DRP",
+            headline: "Continuidad Operacional y Recuperación ante Desastres",
+            intro: "La continuidad de tu negocio es prioridad. Nuestra arquitectura en la nube apunta a una disponibilidad del 99,597 % (SLA), con planes de recuperación basados en las buenas prácticas de ISO 22301.",
             sections: [
                 {
-                    heading: "Arquitectura de Alta Disponibilidad",
-                    body: "Despliegue multi-región activo-pasivo con failover automático < 5 minutos. Load balancers con health checks cada 10 segundos. Bases de datos con replicación síncrona cross-region (read replicas en 2 regiones adicionales). CDN edge nodes distribuidos para disponibilidad de assets estáticos con 100% SLA."
+                    heading: "Alta Disponibilidad",
+                    body: "Usamos infraestructura en la nube con servicios administrados, balanceo de carga y CDN para mantener tu sistema disponible y responder ante fallas."
                 },
                 {
-                    heading: "Backup y Recovery (RTO/RPO)",
-                    body: "Backups automatizados cada hora con retención de 30 días (cifrados AES-256). RTO objetivo: < 4 horas para recuperación completa del sistema. RPO objetivo: < 1 hora de pérdida máxima de datos. Pruebas de restore documentadas mensualmente con evidencia de éxito. Almacenamiento de backups en región geográfica diferente según Ley N°19.628."
+                    heading: "Respaldos y Recuperación (RTO/RPO)",
+                    body: "Respaldos automáticos y cifrados. Objetivo de recuperación (RTO): menos de 4 horas. Objetivo de pérdida máxima de datos (RPO): menos de 1 hora. Probamos la restauración de respaldos para confirmar que funcionan."
                 },
                 {
-                    heading: "Plan de Respuesta a Incidentes (IRP)",
-                    body: "Runbooks detallados para cada escenario de desastre (ransomware, falla de DC, brecha de datos). Equipo de respuesta 24/7 con escalamiento definido. Simulacros de DR semestrales con métricas MTTD/MTTR documentadas. Post-mortems obligatorios con análisis de causa raíz (5 Whys + Fishbone)."
+                    heading: "Respuesta a Incidentes",
+                    body: "Procedimientos documentados para los escenarios más críticos (ransomware, caída del servicio, filtración de datos), con responsables y escalamiento definidos. Después de cada incidente analizamos la causa raíz."
                 }
             ],
-            cta: "Solicitar Informe BCP Ejecutivo"
+            cta: "Conversar sobre continuidad"
         }
     },
     {
         id: "devsecops-sast-dast",
         title: "Pipeline DevSecOps & SAST/DAST",
-        shortDesc: "Análisis de seguridad estático y dinámico continuo (SAST/DAST) integrado en el pipeline CI/CD antes de cada despliegue a producción.",
+        shortDesc: "Análisis de seguridad del código integrado en el pipeline CI/CD antes de cada despliegue a producción.",
         icon: <Terminal className="w-5 h-5" />,
-        badge: "SAST · DAST · CI/CD · SCA",
+        badge: "SAST · CI/CD · SCA",
         modal: {
-            tag: "DevSecOps Pipeline",
-            headline: "Seguridad Integrada en Cada Commit — Shift-Left Security",
-            intro: "Adoptamos el enfoque 'Security as Code' con controles automáticos de seguridad en cada etapa del ciclo de vida del software (SDLC). El objetivo es detectar vulnerabilidades en el origen — en el código — antes de llegar a producción.",
+            tag: "DevSecOps",
+            headline: "Seguridad Integrada desde el Código",
+            intro: "Incorporamos controles de seguridad en el ciclo de desarrollo para detectar vulnerabilidades en el código antes de que lleguen a producción.",
             sections: [
                 {
-                    heading: "SAST — Análisis Estático (Pre-commit)",
-                    body: "Análisis estático integrado en el IDE y el pipeline CI/CD como quality gate bloqueante. Herramientas: Semgrep (reglas customizadas para el stack Next.js/TypeScript), ESLint Security Plugin y CodeQL. Umbral de severidad: 0 vulnerabilidades CRITICAL o HIGH permiten el merge a main."
+                    heading: "Análisis Estático (SAST)",
+                    body: "Análisis automático del código y reglas de linting en el pipeline de integración continua, como control antes de cada despliegue."
                 },
                 {
-                    heading: "DAST — Análisis Dinámico (Pre-producción)",
-                    body: "OWASP ZAP en modo headless ejecutado automáticamente en el entorno de staging antes de cada release. Escaneo activo de APIs REST con fuzzing de parámetros. Resultados integrados en el dashboard de seguridad del equipo con asignación automática de tickets para hallazgos. SCA (Software Composition Analysis) con detección de licencias incompatibles y CVEs en dependencias."
+                    heading: "Dependencias (SCA)",
+                    body: "Revisión de dependencias para detectar vulnerabilidades conocidas (CVE) y actualizarlas a tiempo."
                 },
                 {
-                    heading: "Infraestructura como Código Segura (IaC)",
-                    body: "Escaneo de templates Terraform/Pulumi con Checkov y Terrascan para detectar misconfiguraciones de cloud (puertos abiertos, buckets públicos, cifrado ausente). Políticas de seguridad como código (OPA/Rego) aplicadas en el Admission Controller de Kubernetes. Secretos gestionados con Vault o AWS Secrets Manager — prohibido en variables de entorno no cifradas."
+                    heading: "Secretos y Configuración",
+                    body: "Las credenciales se guardan en gestores de secretos o variables de entorno protegidas, nunca en el código fuente. Revisamos la configuración de la nube para evitar exposiciones como puertos abiertos o almacenamiento público."
                 }
             ],
-            cta: "Ver Métricas del Pipeline de Seguridad"
+            cta: "Conversar sobre tu ciclo de desarrollo"
         }
     }
 ];
@@ -422,7 +422,7 @@ export default function SeguridadPage() {
                                 Seguridad que protege <span className="text-[#6AA5F5]">tu operación</span>
                             </h1>
                             <p className="mt-7 max-w-xl text-lg leading-relaxed text-slate-300">
-                                Operamos bajo estándares globales, cumplimos la Ley Marco de Ciberseguridad y estamos en proceso de certificación{" "}
+                                Trabajamos con buenas prácticas internacionales, alineados a la Ley Marco de Ciberseguridad, y estamos en proceso de certificación{" "}
                                 <strong className="font-bold text-white">NCh-ISO 27001</strong> para proteger los datos de tu empresa.
                             </p>
                             <div className="mt-10 flex flex-col gap-4 sm:flex-row">
