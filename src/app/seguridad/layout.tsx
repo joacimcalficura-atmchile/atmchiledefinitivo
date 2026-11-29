@@ -5,7 +5,7 @@ export const metadata: Metadata = {
     // El template del layout raíz ya agrega «| ATM Chile».
     title: "Ciberseguridad 360 | NCh-ISO 27001 & Ley Marco Chile",
     description:
-        "Centro de Mando de Ciberseguridad de ATM Chile. Cumplimiento de la Ley N°21.663 (Ley Marco de Ciberseguridad), SGSI alineado a NCh-ISO 27001 (en proceso de certificación), arquitectura Zero Trust, OWASP Top 10 y pipeline DevSecOps/SAST/DAST para empresas chilenas.",
+        "Centro de Mando de Ciberseguridad de ATM Chile. Prácticas alineadas a la Ley N°21.663 (Ley Marco de Ciberseguridad), SGSI alineado a NCh-ISO 27001 (en proceso de certificación), arquitectura Zero Trust, OWASP Top 10 y pipeline DevSecOps con análisis de código para empresas chilenas.",
     keywords: [
         "ciberseguridad chile",
         "ISO 27001 chile",
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
         siteName: "ATM Chile",
         title: "Ciberseguridad 360 — ATM Chile | NCh-ISO 27001 & Ley Marco N°21.663",
         description:
-            "Plataforma de seguridad empresarial alineada a la normativa chilena. Zero Trust, encriptación AES-256, OWASP Top 10, DevSecOps y cumplimiento de la Ley N°21.663 de Ciberseguridad.",
+            "Plataforma de seguridad empresarial alineada a la normativa chilena. Zero Trust, encriptación AES-256, OWASP Top 10, DevSecOps y prácticas acordes a la Ley N°21.663 de Ciberseguridad.",
         images: [
             {
                 url: "https://www.atmchile.com/images/executive-security.png",
@@ -110,11 +110,11 @@ export default function SeguridadLayout({
                             name: "Pilares de Seguridad",
                             itemListElement: [
                                 { "@type": "Offer", name: "SGSI alineado a NCh-ISO 27001 (en proceso de certificación)" },
-                                { "@type": "Offer", name: "Cumplimiento Ley Marco N°21.663" },
+                                { "@type": "Offer", name: "Alineamiento a la Ley Marco N°21.663" },
                                 { "@type": "Offer", name: "Arquitectura Zero Trust & AES-256" },
                                 { "@type": "Offer", name: "Sanitización OWASP Top 10" },
                                 { "@type": "Offer", name: "Continuidad de Negocio BCP/DRP" },
-                                { "@type": "Offer", name: "Pipeline DevSecOps SAST/DAST" },
+                                { "@type": "Offer", name: "Pipeline DevSecOps con análisis de código" },
                             ],
                         },
                     }),
