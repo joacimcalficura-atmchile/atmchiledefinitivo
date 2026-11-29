@@ -16,7 +16,7 @@ const CAPABILITIES = [
         id: "cyber",
         title: "Ciberseguridad 360",
         description: "Evaluación estratégica y blindaje de infraestructura. Entornos de alta confianza contra OWASP Top 10 y Zero-Day.",
-        stack: "ISO 27001 / PENTESTING",
+        stack: "LEY 21.663 / OWASP",
         icon: <ShieldCheck size={28} className="text-[#176BDE]" />
     },
     {

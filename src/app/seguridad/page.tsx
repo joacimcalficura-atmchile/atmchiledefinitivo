@@ -154,7 +154,7 @@ const PILLARS: SecurityPillar[] = [
                     body: "Auditoría semanal automatizada de dependencias con `npm audit` y Snyk. Política de dependencias: solo versiones LTS con mantenimiento activo. Headers de seguridad HTTP configurados: HSTS (max-age=31536000), X-Frame-Options: DENY, X-Content-Type-Options: nosniff, Permissions-Policy restrictiva."
                 }
             ],
-            cta: "Ver Informe de Pentest Último Ciclo"
+            cta: "Solicitar Detalle de Controles OWASP"
         }
     },
     {
@@ -166,7 +166,7 @@ const PILLARS: SecurityPillar[] = [
         modal: {
             tag: "ISO 22301 · BCP / DRP",
             headline: "Continuidad Operacional y Recuperación ante Desastres Garantizada",
-            intro: "La continuidad del negocio de cada cliente es no negociable. Nuestra arquitectura cloud-native está diseñada para garantizar una disponibilidad del 99,597 % (SLA) con planes de recuperación probados y documentados bajo ISO 22301.",
+            intro: "La continuidad del negocio de cada cliente es no negociable. Nuestra arquitectura cloud-native está diseñada para garantizar una disponibilidad del 99,597 % (SLA) con planes de recuperación probados y documentados según las buenas prácticas de ISO 22301.",
             sections: [
                 {
                     heading: "Arquitectura de Alta Disponibilidad",

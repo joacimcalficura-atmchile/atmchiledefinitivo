@@ -15,7 +15,6 @@ export const metadata: Metadata = {
         "zero trust",
         "OWASP Top 10",
         "DevSecOps",
-        "pentesting chile",
         "BCP DRP chile",
         "ANCI chile",
         "CSIRT gobierno chile",

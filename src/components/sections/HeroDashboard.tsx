@@ -45,7 +45,7 @@ const rightServices: ServiceCard[] = [
         title: "Ciberseguridad 360",
         desc: "Evaluación estratégica y blindaje. Entornos de alta confianza contra OWASP Top 10 y Zero-Day.",
         icon: <ShieldCheck className="w-5 h-5" />,
-        tech: "ISO 27001 / Pentesting"
+        tech: "Ley 21.663 / OWASP"
     },
     {
         title: "Arquitectura Cloud",

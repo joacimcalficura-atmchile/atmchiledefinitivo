@@ -70,7 +70,7 @@ export const Club100 = () => {
 
                         <ul className="space-y-4 pt-4">
                             {[
-                                { icon: <Lock size={20} />, text: "Pentesting continuo y evaluaciones estratégicas Zero-Day." },
+                                { icon: <Lock size={20} />, text: "Revisión continua de seguridad y gestión de vulnerabilidades." },
                                 { icon: <Zap size={20} />, text: "Implementación prioritaria de Agentes IA." },
                                 { icon: <ShieldCheck size={20} />, text: "Soporte de arquitectura cloud 24/7." }
                             ].map((item, i) => (
