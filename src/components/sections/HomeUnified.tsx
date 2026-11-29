@@ -398,11 +398,11 @@ export const HomeUnified = ({ reels }: HomeUnifiedProps) => {
 
                             <h3 className="text-xl font-bold text-slate-900 mb-4 group-hover:text-[#176BDE] transition-colors">Ciberseguridad 360</h3>
                             <p className="text-slate-600 text-sm leading-relaxed mb-6 flex-grow">
-                                Protección integral de infraestructuras críticas en el Hub Metropolitano. Auditoría preventiva, Pentesting y cumplimiento de estándares internacionales ISO 27001.
+                                Protección integral de la infraestructura y los datos de tu empresa. Evaluación de riesgos, control de accesos, cifrado y respaldos, alineados a la Ley Marco de Ciberseguridad.
                             </p>
                             <div className="pt-4 border-t border-slate-200 mt-auto">
                                 <span className="text-[0.6875rem] font-bold text-slate-600 uppercase tracking-widest block mb-2">Tech Stack</span>
-                                <p className="text-xs font-semibold text-slate-500 italic">ISO 27001 / Pentesting / Zero Trust</p>
+                                <p className="text-xs font-semibold text-slate-500 italic">Ley 21.663 / OWASP / Zero Trust</p>
                             </div>
                             <Link href="/seguridad" className="mt-6 flex items-center justify-center w-full py-3 bg-slate-50 group-hover:bg-[#176BDE]/10 text-slate-600 group-hover:text-[#176BDE] font-bold rounded-lg transition-colors text-sm">
                                 Centro de Mando
@@ -449,7 +449,7 @@ export const HomeUnified = ({ reels }: HomeUnifiedProps) => {
                                 className="space-y-4 md:space-y-6 mb-10 md:mb-12"
                             >
                                 {[
-                                    { title: "Pentesting continuo", desc: "Seguridad proactiva sin interrupciones." },
+                                    { title: "Revisión de seguridad continua", desc: "Monitoreo y mejora de controles sin interrumpir tu operación." },
                                     { title: "Implementación prioritaria de Agentes IA", desc: "Acceso beta a nueva tecnología de automatización." },
                                     { title: "Soporte de arquitectura cloud 24/7", desc: "Línea directa con especialistas, sin intermediarios." }
                                 ].map((item, idx) => (

@@ -28,7 +28,7 @@ const services: ServiceItem[] = [
         title: "Ciberseguridad 360",
         description: "Evaluación estratégica y blindaje de infraestructura. Entornos de alta confianza contra OWASP Top 10 y Zero-Day.",
         icon: <ShieldCheck className="w-6 h-6" />,
-        tech: "ISO 27001 / Pentesting"
+        tech: "Ley 21.663 / OWASP"
     },
     {
         title: "Arquitectura Cloud",
