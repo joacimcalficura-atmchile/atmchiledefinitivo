@@ -6,6 +6,7 @@ import { Providers } from "@/components/providers/Providers";
 import { FloatingChatWidget } from "@/components/ui/FloatingChatWidget";
 import { FloatingWhatsApp } from "@/components/ui/FloatingWhatsApp";
 import { SectionRail } from "@/components/ui/SectionRail";
+import { OcultarEnTarjeta } from "@/components/equipo/OcultarEnTarjeta";
 import { OriginCapture } from "@/components/ui/OriginCapture";
 import { ConsentedAnalytics } from "@/components/ui/ConsentedAnalytics";
 import { ConsentManager } from "@/components/ui/ConsentManager";
@@ -146,17 +147,23 @@ export default function RootLayout({
             aria-hidden="true"
           />
 
-          <Navbar />
+          <OcultarEnTarjeta>
+            <Navbar />
+          </OcultarEnTarjeta>
           
           <main id="contenido" tabIndex={-1} className="relative min-h-screen flex flex-col pt-24 outline-none">
             {children}
           </main>
 
-          <SectionRail />
+          <OcultarEnTarjeta>
+            <SectionRail />
+          </OcultarEnTarjeta>
           {/* Botones flotantes dentro de una región con nombre, para lectores de pantalla. */}
           <aside aria-label="Contacto rápido y accesibilidad">
-            <FloatingChatWidget />
-            <FloatingWhatsApp />
+            <OcultarEnTarjeta>
+              <FloatingChatWidget />
+              <FloatingWhatsApp />
+            </OcultarEnTarjeta>
             <AccessibilityPanel />
           </aside>
           <OriginCapture />
